@@ -12,7 +12,7 @@ def show_arguments(func):
     return wrapper
 
 @show_arguments
-def test_func(a, b, name="Player"):
+def test_func(a=0, b=0, name="Player"):
     return a + b
 
 test_func(5, 10, name="Alice")
